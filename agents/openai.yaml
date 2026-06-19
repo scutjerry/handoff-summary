@@ -1,0 +1,7 @@
+interface:
+  display_name: "Handoff Summary"
+  short_description: "Summarize chats and transcripts into a handoff brief."
+  default_prompt: "Use $handoff-summary to summarize this chat or transcript files into a handoff brief."
+
+policy:
+  allow_implicit_invocation: true
